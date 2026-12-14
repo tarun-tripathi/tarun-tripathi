@@ -14,20 +14,20 @@
 
 ---
 
-## 👨‍💻 About Me
+## 👋 About Me
 
-```python
-class Tarun:
-    role      = "Python Developer (Fresher)"
-    education = "B.Tech CSE, LNCT Bhopal (2026)"
-    location  = "Bengaluru, India"
-    focus     = ["Data pipelines", "SQL", "NLP-to-SQL chatbots", "Streamlit apps"]
-    learning  = ["Machine Learning", "LLM apps", "Data Structures & Algorithms"]
-    languages = ["English", "Hindi", "Hinglish"]
+> *"I write poetry in Hindi and code in Python. Both are about making a mess make sense."*
 
-    def pitch(self):
-        return "I turn messy data into clean, reliable, usable software."
-```
+I'm a CS graduate from Bihar, now building in Bengaluru. Most freshers build to-do apps. I got hooked on a harder question: **how do you let someone ask a database a question in their own language?**
+
+So I built a chatbot that understands **English, Hindi, Hinglish and German**, turns the question into SQL, and answers from real investment data.
+
+| 🌱 | |
+|:--|:--|
+| **Roots** | Ara, Bihar. I think in Hindi, code in English, and chat in Hinglish |
+| **Right now** | Building NLP-to-SQL and data apps, and sharpening SQL and DSA every day |
+| **Off-screen** | Author of two published books (poetry and short stories), and I run a YouTube channel, [Thin Doctrine](https://www.youtube.com/@thindoctrine) |
+| **Looking for** | A team where I can ship data and AI products and keep learning fast |
 
 ---
 
@@ -109,11 +109,6 @@ class Tarun:
 - 📜 Exploring Networking with Cisco Packet Tracer, *Cisco Networking Academy* (Aug 2025)
 - 📜 Introduction to Cybersecurity, *Cisco Networking Academy* (Aug 2025)
 
-## ✍️ Beyond Code
-
-Self-published author: a Hindi poetry collection (e-book) and a short story book. I also run the YouTube channel [**Thin Doctrine**](https://www.youtube.com/@thindoctrine).
-
----
 
 ## 📊 GitHub Stats
 
