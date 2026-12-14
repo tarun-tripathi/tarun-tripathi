@@ -59,4 +59,4 @@ Cisco Networking Academy: Packet Tracer, Introduction to Cybersecurity &nbsp;<su
 
 ### Beyond code
 
-Author of two books, including a [Hindi poetry collection](https://play.google.com/store/books/details/TARUN_TRIPATHI_%E0%A4%AF_%E0%A4%A6?id=YURNEQAAQBAJ). YouTube: [Thin Doctrine](https://www.youtube.com/@thindoctrine).
+Author of two books, including a [Hindi poetry collection](https://play.google.com/store/books/details/TARUN_TRIPATHI_%E0%A4%AF_%E0%A4%A6?id=YURNEQAAQBAJ). Thin Doctrine: [YouTube](https://www.youtube.com/@thindoctrine) · [Instagram](https://www.instagram.com/thindoctrine/) · [X](https://x.com/thindoctrine)
