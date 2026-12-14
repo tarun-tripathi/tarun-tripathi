@@ -26,8 +26,8 @@ A chatbot that answers questions about investment data in English, Hindi, Hingli
 
 <br/>
 
-**[Python Portfolio](https://github.com/tarun-tripathi)**  
-Finance tracker, ATM and banking systems, ordering workflow: core Python and object-oriented design with file handling and SQL.  
+**[Python Portfolio](https://github.com/tarun-tripathi/Python-projects)**  
+[Finance Tracker](https://github.com/tarun-tripathi/personal-finance-tracker), [Student Marks Manager](https://github.com/tarun-tripathi/Python-projects/tree/main/student-marks-manager), [ATM System](https://github.com/tarun-tripathi/Python-projects/tree/main/atm-system), [Banking System](https://github.com/tarun-tripathi/Python-projects/tree/main/banking-system) and [Domino's Ordering System](https://github.com/tarun-tripathi/Python-projects/tree/main/dominos-ordering-system): core Python, OOP, file handling and SQL, each with tests.  
 <sub>Python · OOP · File handling · SQL</sub>
 
 ---
