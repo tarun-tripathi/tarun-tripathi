@@ -4,6 +4,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tarun-tripathi-ml/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:taruntripathi7654@gmail.com)
+[![Resume](https://img.shields.io/badge/Resume-PDF-1d4ed8?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/tarun-tripathi/tarun-tripathi/blob/main/Tarun_Tripathi_Resume.pdf)
 [![Live Project](https://img.shields.io/badge/Live_Project-MTSL_Intel-0f172a?style=for-the-badge&logo=streamlit&logoColor=white)](https://mtsl-intel.streamlit.app)
 
 </div>
@@ -67,6 +68,6 @@ Author of two published books, including a [Hindi poetry collection on Google Pl
 
 ## Contact
 
-Email: [taruntripathi7654@gmail.com](mailto:taruntripathi7654@gmail.com) &nbsp;·&nbsp; LinkedIn: [tarun-tripathi-ml](https://www.linkedin.com/in/tarun-tripathi-ml/)
+Resume: [Download PDF](https://github.com/tarun-tripathi/tarun-tripathi/blob/main/Tarun_Tripathi_Resume.pdf) &nbsp;·&nbsp; Email: [taruntripathi7654@gmail.com](mailto:taruntripathi7654@gmail.com) &nbsp;·&nbsp; LinkedIn: [tarun-tripathi-ml](https://www.linkedin.com/in/tarun-tripathi-ml/)
 
 <img width="100%" src="assets/footer.svg" alt="" />
