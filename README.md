@@ -26,8 +26,8 @@ A chatbot that answers questions about investment data in English, Hindi, Hingli
 
 <br/>
 
-**Python Portfolio** &nbsp;·&nbsp; five projects, each in its own repo with tests and a README
-[Finance Tracker](https://github.com/tarun-tripathi/personal-finance-tracker) · [Student Marks Manager](https://github.com/tarun-tripathi/student-marks-manager) · [ATM System](https://github.com/tarun-tripathi/atm-system) · [Banking System](https://github.com/tarun-tripathi/banking-system) · [Domino's Ordering System](https://github.com/tarun-tripathi/dominos-ordering-system)  
+**Python Portfolio** &nbsp;·&nbsp; seven projects, with a README for each
+[Finance Tracker](https://github.com/tarun-tripathi/personal-finance-tracker) · [Student Marks Manager](https://github.com/tarun-tripathi/student-marks-manager) · [ATM System](https://github.com/tarun-tripathi/atm-system) · [Banking System](https://github.com/tarun-tripathi/banking-system) · [Domino's Ordering System](https://github.com/tarun-tripathi/dominos-ordering-system) · [Path Finder in a Maze](https://github.com/tarun-tripathi/Python-projects) · [Snake Water Gun Game](https://github.com/tarun-tripathi/Python-projects)  
 <sub>Python · OOP · File handling · SQL</sub>
 
 ---
