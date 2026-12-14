@@ -1,12 +1,7 @@
 <!-- Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=220&section=header&text=Tarun%20Tripathi&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20Developer%20%7C%20Data%20%26%20AI%20Enthusiast&descSize=20&descAlignY=60" alt="Tarun Tripathi banner" />
+<img width="100%" src="assets/banner.svg" alt="Tarun Tripathi banner" />
 
 <div align="center">
-
-<!-- Typing animation -->
-<a href="https://github.com/tarun-tripathi">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=06B6D4&center=true&vCenter=true&width=640&lines=Turning+messy+data+into+clean+software;Python+%7C+SQL+%7C+Streamlit+%7C+Pandas;Building+NLP-to-SQL+chatbots;Open+to+Python+%26+AI%2FML+roles" alt="Typing animation" />
-</a>
 
 <br/>
 
@@ -137,6 +132,6 @@ Self-published author: a Hindi poetry collection (e-book) and a short story book
 
 ### 🤝 Open to Python Developer and entry-level Data / AI roles. Let's connect!
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1d4ed8,100:0f172a&height=120&section=footer" alt="footer" />
+<img width="100%" src="assets/footer.svg" alt="footer" />
 
 </div>
