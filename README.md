@@ -26,7 +26,7 @@ So I built a chatbot that understands **English, Hindi, Hinglish and German**, t
 |:--|:--|
 | **Roots** | Ara, Bihar. I think in Hindi, code in English, and chat in Hinglish |
 | **Right now** | Building NLP-to-SQL and data apps, and sharpening SQL and DSA every day |
-| **Off-screen** | Author of two published books (poetry and short stories), and I run a YouTube channel, [Thin Doctrine](https://www.youtube.com/@thindoctrine) |
+| **Off-screen** | Author of two published books, including a [Hindi poetry collection on Google Play Books](https://play.google.com/store/books/details/TARUN_TRIPATHI_%E0%A4%AF_%E0%A4%A6?id=YURNEQAAQBAJ), and I run a YouTube channel, [Thin Doctrine](https://www.youtube.com/@thindoctrine) |
 | **Looking for** | A team where I can ship data and AI products and keep learning fast |
 
 ---
