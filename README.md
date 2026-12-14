@@ -1,15 +1,15 @@
 <h1 align="center">Tarun Tripathi</h1>
 
 <p align="center">
-  Python Developer &nbsp;·&nbsp; Data &amp; AI<br/>
-  <sub>Bengaluru, India</sub>
+  Python Developer &nbsp;·&nbsp; Data &amp; AI<br/>  
+  <sub>Bengaluru, India</sub>  
 </p>
 
 <p align="center">
-  <a href="https://github.com/tarun-tripathi/tarun-tripathi/blob/main/Tarun_Tripathi_Resume.pdf">Resume</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/tarun-tripathi-ml/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:taruntripathi7654@gmail.com">Email</a> &nbsp;·&nbsp;
-  <a href="https://mtsl-intel.streamlit.app">Live project</a>
+  <a href="https://github.com/tarun-tripathi/tarun-tripathi/blob/main/Tarun_Tripathi_Resume.pdf">Resume</a> &nbsp;·&nbsp;  
+  <a href="https://www.linkedin.com/in/tarun-tripathi-ml/">LinkedIn</a> &nbsp;·&nbsp;  
+  <a href="mailto:taruntripathi7654@gmail.com">Email</a> &nbsp;·&nbsp;  
+  <a href="https://mtsl-intel.streamlit.app">Live project</a>  
 </p>
 
 <br/>
@@ -20,14 +20,14 @@ I build data pipelines and applications that turn raw data into systems you can 
 
 ### Selected work
 
-**[MTSL Intel](https://github.com/tarun-tripathi/MTSL-Intel)** &nbsp;·&nbsp; [live app](https://mtsl-intel.streamlit.app)
-A chatbot that answers questions about investment data in English, Hindi, Hinglish and German by converting them to SQL.
+**[MTSL Intel](https://github.com/tarun-tripathi/MTSL-Intel)** &nbsp;·&nbsp; [live app](https://mtsl-intel.streamlit.app)  
+A chatbot that answers questions about investment data in English, Hindi, Hinglish and German by converting them to SQL.  
 <sub>Python · Pandas · PostgreSQL · Streamlit · Gemini &nbsp;|&nbsp; 5,170 records, 8 cleaning and 11 validation rules, 5-page app</sub>
 
 <br/>
 
-**[Python Portfolio](https://github.com/tarun-tripathi)**
-Finance tracker, ATM and banking systems, ordering workflow: core Python and object-oriented design with file handling and SQL.
+**[Python Portfolio](https://github.com/tarun-tripathi)**  
+Finance tracker, ATM and banking systems, ordering workflow: core Python and object-oriented design with file handling and SQL.  
 <sub>Python · OOP · File handling · SQL</sub>
 
 ---
@@ -43,16 +43,16 @@ Finance tracker, ATM and banking systems, ordering workflow: core Python and obj
 
 ### Skills
 
-**Languages** &nbsp; Python · SQL · HTML · CSS
-**Data** &nbsp; NumPy · Pandas · Matplotlib · Seaborn · PostgreSQL · SQLite
-**AI** &nbsp; Streamlit · Gemini · Ollama · Mistral
+**Languages** &nbsp; Python · SQL · HTML · CSS  
+**Data** &nbsp; NumPy · Pandas · Matplotlib · Seaborn · PostgreSQL · SQLite  
+**AI** &nbsp; Streamlit · Gemini · Ollama · Mistral  
 **Tools** &nbsp; Git · GitHub · Jupyter · VS Code
 
 ---
 
 ### Education
 
-**B.Tech, Computer Science Engineering**, Lakshmi Narain College of Technology, Bhopal &nbsp;<sub>2022 – 2026</sub>
+**B.Tech, Computer Science Engineering**, Lakshmi Narain College of Technology, Bhopal &nbsp;<sub>2022 – 2026</sub>  
 Cisco Networking Academy: Packet Tracer, Introduction to Cybersecurity &nbsp;<sub>2025</sub>
 
 ---
