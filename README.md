@@ -32,7 +32,7 @@ A multilingual Streamlit prototype for exploring an illustrative five-year inves
 
 **Python Portfolio** &nbsp;·&nbsp; seven practice projects
 
-[Finance Tracker](https://github.com/tarun-tripathi/personal-finance-tracker) · [Student Marks Manager](https://github.com/tarun-tripathi/student-marks-manager) · [ATM System](https://github.com/tarun-tripathi/atm-system) · [Banking System](https://github.com/tarun-tripathi/banking-system) · [Domino's Ordering System](https://github.com/tarun-tripathi/dominos-ordering-system) · [Path Finder in a Maze](https://github.com/tarun-tripathi/Python-projects) · [Snake Water Gun Game](https://github.com/tarun-tripathi/Python-projects)
+[Finance Tracker](https://github.com/tarun-tripathi/personal-finance-tracker) · [Student Marks Manager](https://github.com/tarun-tripathi/student-marks-manager) · [ATM System](https://github.com/tarun-tripathi/atm-system) · [Banking System](https://github.com/tarun-tripathi/banking-system) · [Domino's Ordering System](https://github.com/tarun-tripathi/dominos-ordering-system) · [Path Finder in a Maze](https://github.com/tarun-tripathi/Python-projects/tree/main/path-finder) · [Snake Water Gun Game](https://github.com/tarun-tripathi/Python-projects/tree/main/snake-water-gun)
 
 <sub>Python · OOP · File handling · SQL</sub>
 
