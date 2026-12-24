@@ -31,6 +31,12 @@ A multilingual Streamlit prototype for exploring an illustrative five-year inves
 
 <br/>
 
+**[UniSum](https://github.com/tarun-tripathi/UniSum)** &nbsp;·&nbsp; group project, team of 3
+
+Question answering over PDFs, websites and YouTube videos. **My part:** the RAG pipeline: text chunking, embeddings, ChromaDB retrieval and grounded prompting with DeepSeek-R1.
+
+<br/>
+
 **Python Portfolio** &nbsp;·&nbsp; seven practice projects
 
 [Finance Tracker](https://github.com/tarun-tripathi/personal-finance-tracker) · [Student Marks Manager](https://github.com/tarun-tripathi/student-marks-manager) · [ATM System](https://github.com/tarun-tripathi/atm-system) · [Banking System](https://github.com/tarun-tripathi/banking-system) · [Domino's Ordering System](https://github.com/tarun-tripathi/dominos-ordering-system) · [Path Finder in a Maze](https://github.com/tarun-tripathi/Python-projects/tree/main/path-finder) · [Snake Water Gun Game](https://github.com/tarun-tripathi/Python-projects/tree/main/snake-water-gun)
@@ -61,6 +67,7 @@ A multilingual Streamlit prototype for exploring an illustrative five-year inves
 ### Education
 
 **B.Tech, Computer Science Engineering**, Lakshmi Narain College of Technology, Bhopal &nbsp;<sub>2022 – 2026</sub>  
+**Training (in progress):** Python with Data Science and full-stack concepts, PySpiders, Basavanagudi  
 Cisco Networking Academy: Packet Tracer, Introduction to Cybersecurity &nbsp;<sub>2025</sub>
 
 ---
