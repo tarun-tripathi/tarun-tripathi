@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://tarun-tripathi.github.io/"><b>Portfolio</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/tarun-tripathi/tarun-tripathi/blob/main/Tarun_Tripathi_Resume.pdf">Download Resume (PDF)</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/tarun-tripathi-ml/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:taruntripathi7654@gmail.com">Email</a> &nbsp;·&nbsp;
