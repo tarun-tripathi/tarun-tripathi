@@ -9,13 +9,12 @@
   <a href="https://tarun-tripathi.github.io/"><b>Portfolio</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/tarun-tripathi/tarun-tripathi/blob/main/Tarun_Tripathi_Resume.pdf">Download Resume (PDF)</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/tarun-tripathi-ml/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:taruntripathi7654@gmail.com">Email</a> &nbsp;·&nbsp;
-  <a href="https://mtsl-intel.streamlit.app">Live project</a>
+  <a href="mailto:taruntripathi7654@gmail.com">Email</a>
 </p>
 
 <br/>
 
-I build Python applications and data workflows that make information easier to explore and understand. B.Tech in Computer Science (2026), with internship experience in AI/ML. Interested in Python, Data and AI roles.
+I build Python applications and data workflows that make information easier to explore and understand. B.Tech in Computer Science (2026), with AI/ML internship experience. Interested in Python, Data and AI roles.
 
 ---
 
@@ -31,9 +30,17 @@ A multilingual Streamlit prototype for exploring an illustrative five-year inves
 
 <br/>
 
-**[UniSum](https://github.com/tarun-tripathi/UniSum)** &nbsp;·&nbsp; group project, team of 3
+**[UniSum](https://github.com/tarun-tripathi/UniSum)** &nbsp;·&nbsp; [Live demo](https://unisum.streamlit.app/) &nbsp;·&nbsp; group project, team of 3
 
-Question answering over PDFs, websites and YouTube videos. **My part:** the RAG pipeline: text chunking, embeddings, ChromaDB retrieval and grounded prompting with DeepSeek-R1.
+A multi-source RAG assistant for asking questions across PDFs, public webpages and YouTube transcripts. **My documented contribution:** the RAG pipeline, including text chunking, embeddings, vector retrieval and grounded prompting.
+
+The repository contains two distinct implementations:
+- **Cloud demo:** Streamlit, Supabase PostgreSQL with pgvector, FastEmbed embeddings and Gemini answer generation.
+- **Original local implementation:** FastAPI and ChromaDB, with DeepSeek-R1 through Hugging Face.
+
+<sub>Python · RAG · Streamlit · PostgreSQL · pgvector · Supabase · FastEmbed · Gemini · ChromaDB (local) · FastAPI</sub>
+
+<sub>**Project note:** Built by a three-person B.Tech project team at LNCT Bhopal. The public cloud demo has usage limits and is intended for non-confidential sample material, not production workloads.</sub>
 
 <br/>
 
@@ -58,8 +65,8 @@ Question answering over PDFs, websites and YouTube videos. **My part:** the RAG 
 ### Skills
 
 **Languages** &nbsp; Python · SQL · HTML · CSS  
-**Data** &nbsp; NumPy · Pandas · Matplotlib · Seaborn · PostgreSQL · SQLite  
-**AI & App Development** &nbsp; Streamlit · Gemini · Ollama · Mistral  
+**Data** &nbsp; NumPy · Pandas · Matplotlib · Seaborn · PostgreSQL · SQLite · pgvector  
+**AI & App Development** &nbsp; Streamlit · RAG · Gemini · FastEmbed · Ollama · Mistral · ChromaDB  
 **Tools** &nbsp; Git · GitHub · Jupyter · VS Code
 
 ---
