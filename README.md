@@ -30,12 +30,12 @@ A multilingual Streamlit prototype for exploring an illustrative five-year inves
 
 <br/>
 
-**[UniSum](https://github.com/tarun-tripathi/UniSum)** &nbsp;·&nbsp; [Live demo](https://unisum.streamlit.app/) &nbsp;·&nbsp; group project, team of 3
+**[UniSum](https://github.com/tarun-tripathi/UniSum)** &nbsp;·&nbsp; [Live demo](https://unisum.streamlit.app/) &nbsp;·&nbsp; [Showcase](https://tarun-tripathi.github.io/UniSum/) &nbsp;·&nbsp; group project, team of 3
 
 A multi-source RAG assistant for asking questions across PDFs, public webpages and YouTube transcripts. **My documented contribution:** the RAG pipeline, including text chunking, embeddings, vector retrieval and grounded prompting.
 
 The repository contains two distinct implementations:
-- **Cloud demo:** Streamlit, Supabase PostgreSQL with pgvector, FastEmbed embeddings and Gemini answer generation.
+- **Cloud demo:** Redesigned light-mode Streamlit workspace (per-source Q&A history, Enter-to-submit forms, live session sources sidebar), Supabase PostgreSQL with pgvector, FastEmbed embeddings and Gemini answer generation.
 - **Original local implementation:** FastAPI and ChromaDB, with DeepSeek-R1 through Hugging Face.
 
 <sub>Python · RAG · Streamlit · PostgreSQL · pgvector · Supabase · FastEmbed · Gemini · ChromaDB (local) · FastAPI</sub>
